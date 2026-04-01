@@ -4,7 +4,7 @@
 #include "eigenbayesrkernel.h"
 #include "raggedbayesrkernel.h"
 #include "sparsemarker.h"
-
+#include <mutex>
 SparseBayesRRG::SparseBayesRRG(const Data *data, const Options *opt)
     : BayesRBase(data, opt)
 {

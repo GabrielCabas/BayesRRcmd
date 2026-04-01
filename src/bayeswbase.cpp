@@ -20,6 +20,7 @@
 #include <chrono>
 #include <numeric>
 #include <random>
+#include <mutex>
 
 /* Pre-calculate used constants */
 #define PI 3.14159
